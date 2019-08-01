@@ -20,8 +20,7 @@ Modify the 360-degree YUV file into the required resolutions for the media profi
 
 According to Annex D.6.3., there would be three different resolution of the same YUVs.
 
-
-![annexd63](uploads/6a1ad6509e85da4ebe9904608926a827/image.png)
+![annexd63](img/annexd63.png)
 
 ## Step 2. Encoding 
 
